@@ -2,6 +2,16 @@
 
 会議・配信の音声（システム音声 / マイク / ファイル）をローカルでリアルタイムに文字起こしし、翻訳して原文＋訳文をフローティング字幕で表示する。クラウド送信なし（Apple Silicon / MLX）。
 
+## デモ動画
+
+AIニュースの日本語音声をMacで翻訳し、原文と英訳を並べて表示する38秒のデモです。字幕画面は再現で、字幕は番組原稿に合わせて校正しています。
+
+[![ポッドキャストの波形と日本語・英語の字幕が並んだデモ画面](brag-output/meeting-translater-podcast-demo.jpg)](brag-output/meeting-translater-podcast-demo.mp4)
+
+[デモ動画を開く（MP4・38秒）](brag-output/meeting-translater-podcast-demo.mp4)
+
+## 音声処理の流れ
+
 ```
 音声 (マイク / BlackHole / --file)
   └→ silero-vad（発話区間検出）

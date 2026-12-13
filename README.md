@@ -6,9 +6,9 @@
 
 AIニュースの日本語音声をMacで翻訳し、原文と英訳を並べて表示する38秒のデモです。字幕画面は再現で、字幕は番組原稿に合わせて校正しています。
 
-https://github.com/user-attachments/assets/03680778-3e07-4480-a7d0-685def745fdf
+![デモ動画（GIF・自動再生）](brag-output/meeting-translater-podcast-demo.gif)
 
-[MP4ファイルをダウンロード](brag-output/meeting-translater-podcast-demo.mp4?raw=true)
+[MP4ファイル（音声つき・高画質）をダウンロード](brag-output/meeting-translater-podcast-demo.mp4?raw=true)
 
 ## 音声処理の流れ
 
